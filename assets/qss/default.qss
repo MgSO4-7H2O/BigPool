@@ -1,0 +1,16 @@
+/* Default theme placeholder. Replace with your future art/UI style. */
+QWidget {
+    color: #eaeaea;
+    font-size: 12px;
+}
+
+QPushButton {
+    background: rgba(50, 50, 50, 160);
+    border: 1px solid rgba(255, 255, 255, 40);
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+QPushButton:hover {
+    background: rgba(70, 70, 70, 180);
+}
+
